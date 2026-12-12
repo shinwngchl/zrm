@@ -1,5 +1,5 @@
 {
-	"@context": "https://github.com/shinwngchl/schema/context/zrmref.jsonld",
+	"@context": "https://shinwngchl.github.io/zrm/schema/context/v0.1.1/zrmref.jsonld",
 	"@type": "DefinedTerm",
 	"@id": "crid:1573668924908180480#p64r01",
 	"name": "順・川",
@@ -22,7 +22,8 @@
 		{
 			"@type": "Article",
 			"@id": "crid:1543950420029185024",
-			"name": "吉田(1955:74)"
+			"name": "吉田(1955:74)",
+			"author": "吉田 金彦"
 		},
 		{
 			"@type": "Article",

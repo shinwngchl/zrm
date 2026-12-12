@@ -1,21 +1,33 @@
 {
 	"@context": {
+		"@version": 1.1,
 		"schema": "http://schema.org/",
 		"dcterms": "http://purl.org/dc/terms/",
 		"rdfs": "http://www.w3.org/2000/01/rdf-schema#",
 		"xsd": "http://www.w3.org/2001/XMLSchema#",
 		"zrm": "https://github.com/shinwngchl/ontology#",
-		"DefinedTerm": "schema:DefinedTerm",
+		"DefinedTerm": {
+			"@id": "schema:DefinedTerm",
+			"@context": {
+				"description": {
+					"@id": "zrm:annotation"
+				}
+			}
+		},
 		"Person": "schema:Person",
 		"Bibl": "schema:CreativeWork",
 		"Article": "schema:Article",
 		"Abbreviation": "zrm:Abbreviation",
+		"Class": "zrm:Category",
+		"ScholarlyHypothesis": "zrm:ScholarlyHypothesis",
+		"Note": "zrm:Note",
 		"name": "schema:name",
 		"description": "schema:description",
 		"title": "schema:headline",
 		"author": "schema:author",
 		"publisher": "schema:publisher",
 		"note": "schema:comment",
+		"source": "dcterms:source",
 		"count": {
 			"@id": "zrm:count",
 			"@type": "xsd:integer"

@@ -1,7 +1,7 @@
 {
-	"@context": "https://github.com/shinwngchl/schema/context/zrmref.jsonld",
+	"@context": "https://shinwngchl.github.io/zrm/schema/context/v0.1.1/zrmref.jsonld",
 	"@type": "DefinedTerm",
-	"@id": "crid:1573668924908180480##p63r03",
+	"@id": "crid:1573668924908180480#p63r03",
 	"name": "慈恩",
 	"description": [
 		{
@@ -27,6 +27,7 @@
 		},
 		{
 			"@type": "Article",
+			"@id": "crid:1540291245331945472",
 			"name": "吉田(1954a:78)",
 			"description": "「慈云」等の多くが法華音訓(慧琳音義所引)と法華玄賛(大正藏34所収)であることが判明。"
 		},
@@ -37,6 +38,7 @@
 		},
 		{
 			"@type": "Article",
+			"@id": "crid:1971993809701911472",
 			"name": "池田他(1988)",
 			"description": "「慈」の出典の探索で、法華音訓と法華玄賛以外の多数の撰述書からの引用を証明。"
 		},
@@ -94,7 +96,7 @@
 			"note": "間接引用(孫引き)の可能性"
 		},
 		{
-			"@type": "note",
+			"@type": "Note",
 			"description": "慈恩の直接引用は334条"
 		}
 	]

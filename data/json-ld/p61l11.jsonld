@@ -1,7 +1,7 @@
 {
-	"@context": "https://github.com/shinwngchl/schema/context/zrmref.jsonld",
+	"@context": "https://shinwngchl.github.io/zrm/schema/context/v0.1.1/zrmref.jsonld",
 	"@type": "DefinedTerm",
-	"@id": "crid:1573668924908180480#p61r11",
+	"@id": "crid:1573668924908180480#p61l11",
 	"name": "玉",
 	"description": [
 		{
@@ -9,7 +9,7 @@
 			"name": "書名"
 		},
 		{
-			"@type": ".Bibl",
+			"@type": "Bibl",
 			"@id": "viaf:186330226",
 			"title": "玉篇",
 			"description": "三十卷",

@@ -1,5 +1,5 @@
 {
-	"@context": "https://github.com/shinwngchl/schema/context/zrmref.jsonld",
+	"@context": "https://shinwngchl.github.io/zrm/schema/context/v0.1.1/zrmref.jsonld",
 	"@type": "DefinedTerm",
 	"@id": "crid:1573668924908180480#p62r02",
 	"name": "弘",
@@ -11,7 +11,7 @@
 		{
 			"@type": "Person",
 			"@id": "viaf:70244544",
-			"name": "弘法大師空海(774-885)"
+			"name": "弘法大師空海(774-835)"
 		},
 		{
 			"@type": "Bibl",
@@ -70,7 +70,7 @@
 			"count": 1
 		},
 		{
-			"@type": "note",
+			"@type": "Note",
 			"description": "篆隷万象名義の直接引用は527条"
 		}
 	]

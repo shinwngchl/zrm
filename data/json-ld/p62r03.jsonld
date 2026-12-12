@@ -1,5 +1,5 @@
 {
-	"@context": "https://github.com/shinwngchl/schema/context/zrmref.jsonld",
+	"@context": "https://shinwngchl.github.io/zrm/schema/context/v0.1.1/zrmref.jsonld",
 	"@type": "DefinedTerm",
 	"@id": "crid:1573668924908180480#p62r03",
 	"name": "弘",
@@ -11,11 +11,11 @@
 		{
 			"@type": "Person",
 			"@id": "viaf:70244544",
-			"name": "空海(774-885)"
+			"name": "空海(774-835)"
 		},
 		{
 			"@type": "Bibl",
-			"@id": "crid:zrm-bibl#IchijiChorinno",
+			"@id": "sat:T0958",
 			"title": "金剛頂経一字頂輪王儀軌音義",
 			"description": "一卷"
 		},
@@ -51,7 +51,7 @@
 			"count": 1
 		},
 		{
-			"@type": "note",
+			"@type": "Note",
 			"description": "一字頂輪王儀軌音義の直接引用は7条"
 		}
 	]
